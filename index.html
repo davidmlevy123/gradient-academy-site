@@ -3,7 +3,23 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Gradient Academy</title>
+<title>Gradient Academy: build AI from scratch in Python and NumPy, free in your browser</title>
+<meta name="description" content="A free, hands-on course in AI systems from first principles. In your browser, with nothing to install, you write the code yourself in Python and NumPy: an autograd engine, neural networks, a BPE tokenizer, attention, and a small GPT you train, sample, cache and quantize. Automatic checks on every mission.">
+<link rel="canonical" href="https://davidmlevy123.github.io/gradient-academy-site/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Gradient Academy">
+<meta property="og:title" content="Gradient Academy: build AI from scratch in Python and NumPy, free in your browser">
+<meta property="og:description" content="A free, hands-on course in AI systems from first principles. In your browser, with nothing to install, you write the code yourself in Python and NumPy: an autograd engine, neural networks, a BPE tokenizer, attention, and a small GPT you train, sample, cache and quantize. Automatic checks on every mission.">
+<meta property="og:url" content="https://davidmlevy123.github.io/gradient-academy-site/">
+<meta property="og:image" content="https://davidmlevy123.github.io/gradient-academy-site/img/social.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Gradient Academy: build AI from scratch in Python and NumPy, free in your browser">
+<meta name="twitter:description" content="A free, hands-on course in AI systems from first principles. In your browser, with nothing to install, you write the code yourself in Python and NumPy: an autograd engine, neural networks, a BPE tokenizer, attention, and a small GPT you train, sample, cache and quantize. Automatic checks on every mission.">
+<meta name="twitter:image" content="https://davidmlevy123.github.io/gradient-academy-site/img/social.jpg">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Course", "name": "Gradient Academy", "description": "A free, hands-on course in AI systems from first principles. In your browser, with nothing to install, you write the code yourself in Python and NumPy: an autograd engine, neural networks, a BPE tokenizer, attention, and a small GPT you train, sample, cache and quantize. Automatic checks on every mission.", "url": "https://davidmlevy123.github.io/gradient-academy-site/", "inLanguage": "en", "isAccessibleForFree": true, "educationalLevel": "Intermediate", "teaches": ["automatic differentiation", "neural networks", "tokenization", "transformers", "attention", "GPT", "quantization", "NumPy"], "provider": {"@type": "Organization", "name": "Gradient Academy", "url": "https://davidmlevy123.github.io/gradient-academy-site/"}, "offers": {"@type": "Offer", "category": "Free", "price": 0, "priceCurrency": "USD"}, "hasCourseInstance": {"@type": "CourseInstance", "courseMode": "Online", "courseWorkload": "PT25H"}}</script>
+
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%236b93ff'/%3E%3Cstop offset='1' stop-color='%233ddc97'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='32' height='32' rx='8' fill='url(%23g)'/%3E%3Crect x='10' y='10' width='12' height='12' rx='2' fill='%230b1124'/%3E%3Cg stroke='%230b1124' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='M13 5v5M19 5v5M13 22v5M19 22v5M5 13h5M5 19h5M22 13h5M22 19h5'/%3E%3C/g%3E%3Ccircle cx='16' cy='16' r='2.4' fill='%233ddc97'/%3E%3C/svg%3E">
 <script>/* Set the theme before first paint (the saved choice, else the system's). */
 (function () { var t = "auto"; try { t = JSON.parse(localStorage.getItem("ga.theme")) || "auto"; } catch (e) { }
@@ -16,6 +32,33 @@
   <link rel="stylesheet" crossorigin href="./assets/index-EFgc6N9s.css">
 </head>
 <body>
-<div id="root"></div>
+<div id="root"><main style="max-width:760px;margin:40px auto;padding:0 20px;font:16px/1.6 system-ui,sans-serif">
+<h1>Gradient Academy</h1>
+<p>A free, hands-on course in AI systems from first principles. In your browser, with nothing to install, you write the code yourself in Python and NumPy: an autograd engine, neural networks, a BPE tokenizer, attention, and a small GPT you train, sample, cache and quantize. Automatic checks on every mission.</p>
+<p>Each lesson has notes with the math, missions in a lab (an editor, <em>Run</em> with output and plots, and
+<em>Check</em> with hidden tests), hints, and a quiz that opens the next lesson. Your code and progress are saved in
+your browser.</p>
+<h2>What you build</h2>
+<ol start="0">
+<li><strong>Lesson 0: Arrays are the machine</strong>. NumPy as a vector computer: shapes, broadcasting, FLOPs and bytes. Every model is mostly matrix multiplies. Reading shapes and counting FLOPs and bytes is the first skill.</li>
+<li><strong>Lesson 1: Derivatives you can trust</strong>. Numerical differentiation, the chain rule on a graph, and your own reverse-mode autograd. Training is the chain rule run backwards. Build the engine once and loss.backward() is never magic again.</li>
+<li><strong>Lesson 2: Learning is optimization</strong>. Losses, gradient descent, learning rates, SGD, momentum, Adam and cross-entropy. Every model is trained by the same loop. Knowing why it diverges or crawls is half of ML debugging.</li>
+<li><strong>Lesson 3: Autograd for arrays</strong>. Vector-Jacobian products, broadcasting in reverse, scatter-add, and your own Tensor class. This is the heart of PyTorch and JAX. After this lesson you&#x27;ve written one.</li>
+<li><strong>Lesson 4: Neural networks that train</strong>. Modules, initialization, generalization, dropout, and debugging training runs. Most ML failures are silent. This lesson is the craft of getting a network to actually learn.</li>
+<li><strong>Lesson 5: Text becomes numbers</strong>. UTF-8, byte-pair encoding, counting models, perplexity and embeddings. Every language model starts by turning text into integers. Tokenizers decide cost, context and quirks.</li>
+<li><strong>Lesson 6: Attention and the transformer</strong>. Queries, keys and values, causal masks, multi-head attention, and a GPT of your own. The transformer is the architecture of this era. You&#x27;ll write one, every reshape of it.</li>
+<li><strong>Lesson 7: Train and run a tiny GPT</strong>. Schedules and clipping, sampling, the KV cache, int8 quantization, and scaling laws. Training and serving costs decide what AI products are possible. Here you do both, end to end.</li>
+<li><strong>Lesson 8: Inside the accelerator</strong>. The roofline, tiling, FlashAttention&#x27;s online softmax, and training in low precision. Hardware sets the price of every model. Reasoning about it is a career-long advantage.</li>
+<li><strong>Lesson 9: Scaling laws and compute budgets</strong> <em>(coming soon)</em>. Power laws, compute-optimal training and forecasting. Labs plan billion-dollar runs from small experiments. You&#x27;ll do the same on a laptop.</li>
+<li><strong>Lesson 10: Training across many machines</strong> <em>(coming soon)</em>. Data, tensor and pipeline parallelism; collectives; failures. Frontier training is a distributed-systems problem. CS fundamentals meet ML here.</li>
+<li><strong>Lesson 11: Fine-tuning and alignment</strong> <em>(coming soon)</em>. Instruction tuning, LoRA, preference optimization and RLHF. Most real-world model work is adapting a base model, not training one from scratch.</li>
+<li><strong>Lesson 12: Evaluating models honestly</strong> <em>(coming soon)</em>. Benchmarks, contamination, statistics and LLM-as-judge. Every decision about a model rests on evaluations, and most evaluations are subtly broken.</li>
+<li><strong>Lesson 13: Retrieval, tools and agents</strong> <em>(coming soon)</em>. Embeddings search, RAG, tool calling and agent loops. Products are built from models plus data plus tools. This is the systems layer of AI.</li>
+<li><strong>Lesson 14: Securing AI systems</strong> <em>(coming soon)</em>. Prompt injection, data poisoning, jailbreaks and supply chains. Every system that reads untrusted text with a model in the loop has a new class of vulnerabilities.</li>
+<li><strong>Lesson 15: ML in production</strong> <em>(coming soon)</em>. Serving, batching, latency budgets, monitoring and drift. Shipping and running models reliably is where most ML engineering hours go.</li>
+<li><strong>Lesson 16: Beyond the transformer</strong> <em>(coming soon)</em>. State-space models, diffusion, multimodality and what might come next. Architectures change. The habits from this course (derive, implement, measure) carry over.</li>
+</ol>
+<p>The course is loading: it starts Python in your browser, which takes a little while on the first visit.</p>
+</main></div>
 </body>
 </html>
