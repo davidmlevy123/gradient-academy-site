@@ -1,0 +1,10 @@
+const e=`https://cdn.jsdelivr.net/pyodide/v314.0.8/full/`,t=`/home/pyodide/ga`;async function n({loadPyodide:n,zip:r,mountData:i,status:a=()=>{},indexURL:o=e,onDeadline:s=()=>{}}){a(`Starting Python`);let c=await n(o?{indexURL:o}:{});a(`Loading NumPy and matplotlib`),await c.loadPackage([`numpy`,`matplotlib`],{messageCallback:()=>{}}),a(`Unpacking the course`),c.unpackArchive(r,`zip`,{extractDir:t}),c.registerJsModule(`ga_host`,{deadline:e=>s(Number(e))}),c.FS.mkdirTree(t+`/data`),await i(c,t+`/data`),c.runPython(`
+import os, sys
+os.environ["GA_WEB"] = "1"
+os.environ["MPLBACKEND"] = "Agg"
+sys.path.insert(0, ${JSON.stringify(t)})
+os.chdir(${JSON.stringify(t)})
+import server
+`);let l=c.pyimport(`server`).handle_json;return{py:c,call(e,t,n,r){return JSON.parse(l(e,t,n||``,r===void 0?``:JSON.stringify(r)))}}}let r=null,i=Promise.resolve();const a=(e,t)=>new Promise((n,r)=>e.FS.syncfs(t,e=>e?r(e):n()));(async function(){let{loadPyodide:t}=await import(
+/* @vite-ignore */
+e+`pyodide.mjs`),i=await fetch(new URL(`../py/ga.zip`,self.location.href));if(!i.ok)throw Error(`Couldn't download the course (HTTP ${i.status})`);r=await n({loadPyodide:t,zip:await i.arrayBuffer(),status:e=>postMessage({type:`status`,text:e}),onDeadline:e=>postMessage({type:`deadline`,seconds:e}),async mountData(e,t){e.FS.mount(e.FS.filesystems.IDBFS,{},t),await a(e,!0)}}),postMessage({type:`ready`})})().catch(e=>postMessage({type:`fatal`,error:String(e&&e.message||e)})),onmessage=({data:e})=>{i=i.then(async()=>{let t;try{t=r.call(e.method,e.path,e.query,e.body),e.method===`POST`&&await a(r.py,!1)}catch(e){t={status:500,data:{error:String(e&&e.message||e)}}}postMessage({type:`result`,id:e.id,...t})})};
