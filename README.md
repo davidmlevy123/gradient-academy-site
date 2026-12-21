@@ -7,6 +7,6 @@ A free, hands-on course in AI systems from first principles. In your browser, wi
 Python runs in your browser ([Pyodide](https://pyodide.org)), so there is nothing to install and your code never
 leaves your computer. The first visit downloads Python once; later visits start faster.
 
-Help and bug reports: help.academies@protonmail.com
+Help and bug reports: help@handsonacademies.com
 
 This repository holds the built website only, published with GitHub Pages.
