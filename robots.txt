@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://davidmlevy123.github.io/gradient-academy-site/sitemap.xml
+Sitemap: https://gradient.handsonacademies.com/sitemap.xml
