@@ -28,39 +28,55 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400..800&family=Geist+Mono:wght@400..700&display=swap" rel="stylesheet">
-  <script type="module" crossorigin src="./assets/index-B3-QW03v.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-nlNy_yYV.css">
+  <script type="module" crossorigin src="./assets/index-BN6cUCTz.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DAPr6oyA.css">
+<style>.no-pitch #root > #pitch { display: none; }</style>
+<script>try { if (location.hash.length > 2 || localStorage.getItem("py.last:/api/course") || Object.keys(localStorage).some(function (k) { return /^sb-.*-auth-token$/.test(k); }))
+  document.documentElement.classList.add("no-pitch"); } catch (e) { }</script>
 </head>
 <body>
-<div id="root"><main style="max-width:760px;margin:40px auto;padding:0 20px;font:16px/1.6 system-ui,sans-serif">
-<h1>Gradient Academy</h1>
-<p>A free, hands-on course in AI systems from first principles. In your browser, with nothing to install, you write the code yourself in Python and NumPy: an autograd engine, neural networks, a BPE tokenizer, attention, and a small GPT you train, sample, cache and quantize. Automatic checks on every mission.</p>
-<p>Each lesson has notes with the math, missions in a lab (an editor, <em>Run</em> with output and plots, and
-<em>Check</em> with hidden tests), hints, and a quiz that opens the next lesson. Your code and progress are saved in
-your browser.</p>
-<h2>What you build</h2>
-<ol start="0">
-<li><strong>Lesson 0: Arrays are the machine</strong>. NumPy as a vector computer: shapes, broadcasting, FLOPs and bytes. Every model is mostly matrix multiplies. Reading shapes and counting FLOPs and bytes is the first skill.</li>
-<li><strong>Lesson 1: Derivatives you can trust</strong>. Numerical differentiation, the chain rule on a graph, and your own reverse-mode autograd. Training is the chain rule run backwards. Build the engine once and loss.backward() is never magic again.</li>
-<li><strong>Lesson 2: Learning is optimization</strong>. Losses, gradient descent, learning rates, SGD, momentum, Adam and cross-entropy. Every model is trained by the same loop. Knowing why it diverges or crawls is half of ML debugging.</li>
-<li><strong>Lesson 3: Autograd for arrays</strong>. Vector-Jacobian products, broadcasting in reverse, scatter-add, and your own Tensor class. This is the heart of PyTorch and JAX. After this lesson you&#x27;ve written one.</li>
-<li><strong>Lesson 4: Neural networks that train</strong>. Modules, initialization, generalization, dropout, and debugging training runs. Most ML failures are silent. This lesson is the craft of getting a network to actually learn.</li>
-<li><strong>Lesson 5: Text becomes numbers</strong>. UTF-8, byte-pair encoding, counting models, perplexity and embeddings. Every language model starts by turning text into integers. Tokenizers decide cost, context and quirks.</li>
-<li><strong>Lesson 6: Attention and the transformer</strong>. Queries, keys and values, causal masks, multi-head attention, and a GPT of your own. The transformer is the architecture of this era. You&#x27;ll write one, every reshape of it.</li>
-<li><strong>Lesson 7: Train and run a tiny GPT</strong>. Schedules and clipping, sampling, the KV cache, int8 quantization, and scaling laws. Training and serving costs decide what AI products are possible. Here you do both, end to end.</li>
-<li><strong>Lesson 8: Inside the accelerator</strong>. The roofline, tiling, FlashAttention&#x27;s online softmax, and training in low precision. Hardware sets the price of every model. Reasoning about it is a career-long advantage.</li>
-<li><strong>Lesson 9: Scaling laws and compute budgets</strong>. Power laws, C ≈ 6ND, compute-optimal training and deduplicating data. Labs plan billion-dollar runs from small experiments. You&#x27;ll do the same on a laptop.</li>
-<li><strong>Lesson 10: Training across many machines</strong>. Ring all-reduce, ZeRO sharding, tensor and pipeline parallelism, and failures at scale. Frontier training is a distributed-systems problem. CS fundamentals meet ML here.</li>
-<li><strong>Lesson 11: Fine-tuning and alignment</strong>. Chat templates, loss masking, LoRA, reward models, RLHF and DPO. Most real-world model work is adapting a base model, not training one from scratch.</li>
-<li><strong>Lesson 12: Evaluating models honestly</strong>. Error bars, paired tests, contamination, LLM judges and calibration. Every decision about a model rests on evaluations, and most evaluations are subtly broken.</li>
-<li><strong>Lesson 13: Retrieval, tools and agents</strong>. Vector search, BM25 and RAG, tool calling and the agent loop. Products are built from models plus data plus tools. This is the systems layer of AI.</li>
-<li><strong>Lesson 14: Securing AI systems</strong>. Prompt injection and least privilege, backdoors, and the model supply chain. Every system that reads untrusted text with a model in the loop has a new class of vulnerabilities.</li>
-<li><strong>Lesson 15: ML in production</strong>. Continuous batching, the cost of a token, KV-cache limits, drift and graceful degradation. Shipping and running models reliably is where most ML engineering hours go.</li>
-<li><strong>Lesson 16: Beyond the transformer</strong>. Linear attention and state-space models, diffusion, and images as tokens. Architectures change. The habits from this course (derive, implement, measure) carry over.</li>
-</ol>
-<p>The course is loading: it starts Python in your browser, which takes a little while on the first visit.</p>
-<p>Help and bug reports: <a href="mailto:help@handsonacademies.com">help@handsonacademies.com</a></p>
-</main></div>
+<div id="root"><div id="pitch"><header id="top"><a class="brand" href="#/"><span>Gradient <b>Academy</b></span></a></header><main>
+<section class="wl-hero"><div class="wl-in">
+  <div>
+    <p class="wl-for">For people who can write some Python</p>
+    <h1>Build AI from scratch</h1>
+    <p class="wl-lead">Start by painting a picture with arrays. Seven lessons later, train a GPT you wrote yourself. Only Python and NumPy, with checks that say what works and what to fix.</p>
+    <div class="wl-go">
+      <a class="btn light big" href="#/lab/l00/m1">Paint your first picture</a>
+      <a class="btn outline big" href="#/account">Sign in or create an account</a>
+    </div>
+    <p class="wl-fine">All 17 lessons are free. No account and nothing to install.</p>
+  </div>
+  <figure class="wl-shot">
+    <img src="img/welcome-picture.jpg" width="800" height="800" alt="A three-armed spiral in bright, shifting colours">
+    <figcaption>Mission 0.1: two functions of NumPy, no loops.</figcaption>
+  </figure>
+</div></section>
+<div class="page wl">
+  <h2>What you'll build</h2>
+  <ul class="wl-makes"><li><b>An autograd engine</b><span>Reverse-mode differentiation, so <code>loss.backward()</code> is never magic again.</span><small>Lessons 1 and 3</small></li><li><b>Networks that train</b><span>Initialization, dropout, and how to debug a training run.</span><small>Lesson 4</small></li><li><b>A BPE tokenizer</b><span>Text turned into integers, the way language models read it.</span><small>Lesson 5</small></li><li><b>Attention</b><span>Queries, keys and values, causal masks and every reshape in between.</span><small>Lesson 6</small></li><li><b>A small GPT</b><span>About 120k parameters that you train, sample, cache and quantize.</span><small>Lesson 7</small></li><li><b>Retrieval and agents</b><span>Vector search, BM25 and RAG, tool calling and the agent loop.</span><small>Lesson 13</small></li></ul>
+
+  <figure class="wl-gpt">
+    <blockquote><b>Python is </b>a sequence a specified, and a containing the exception the can a separation the a stance as a resed in ext…</blockquote>
+    <figcaption>Written by the GPT from lesson 7. It starts from nothing and learns one character at a time, on an ordinary computer, in minutes. It isn't clever, but you'll know what every line of it does.</figcaption>
+  </figure>
+
+  <h2>How it works</h2>
+  <dl class="wl-facts">
+    <div><dt>Derive it, write it, measure it</dt><dd>Each lesson has notes with the maths, missions in a lab with a real editor and plots, and a quiz that opens the next lesson.</dd></div>
+    <div><dt>Checks that mean something</dt><dd>Numbers within tolerances, shapes, finite-difference gradient checks and future-token leak tests.</dd></div>
+    <div><dt>Hints, when you want them</dt><dd>Every mission has hints that start gentle and get more specific.</dd></div>
+  </dl>
+
+  <h2>17 lessons in six stages</h2>
+  <ol class="wl-stages"><li><small>Lessons 0 to 2</small><b>Foundations</b><span>Arrays and their costs, derivatives you can trust, and the optimization loop behind all learning.<em>Arrays are the machine · Derivatives you can trust · Learning is optimization</em></span></li><li><small>Lessons 3 and 4</small><b>The engine</b><span>Your own autograd for arrays, and neural networks that actually train.<em>Autograd for arrays · Neural networks that train</em></span></li><li><small>Lessons 5 to 7</small><b>Language models</b><span>Tokenizers, attention, a GPT of your own, and making it generate fast and small.<em>Text becomes numbers · Attention and the transformer · Train and run a tiny GPT</em></span></li><li><small>Lessons 8 to 10</small><b>Systems at scale</b><span>Accelerators, scaling laws and training across thousands of chips.<em>Inside the accelerator · Scaling laws and compute budgets · Training across many machines</em></span></li><li><small>Lessons 11 to 13</small><b>Making models useful</b><span>Fine-tuning and alignment, honest evaluation, retrieval and agents.<em>Fine-tuning and alignment · Evaluating models honestly · Retrieval, tools and agents</em></span></li><li><small>Lessons 14 to 16</small><b>Shipping it</b><span>Security, production engineering, and the architectures that come next.<em>Securing AI systems · ML in production · Beyond the transformer</em></span></li></ol>
+  <p class="wl-time">About 54 hours in all. The lessons take 2.5 to 4.5 hours each, and you can stop anywhere and come back.</p>
+
+  <h2>Questions</h2>
+  <div class="wl-faq"><details><summary>What should I know already?</summary><p>Python: functions, classes and lists. Lesson 0 teaches the NumPy you need, and the maths is taught as you go.</p></details><details><summary>What do I need to install?</summary><p>Nothing. Your code runs in your browser. The first visit downloads Python, which can take a minute on a slow connection.</p></details><details><summary>Is it really free?</summary><p>Yes, all 17 lessons.</p></details><details><summary>Do I need an account?</summary><p>No. Your code and progress are saved in this browser. A free account keeps a copy, so you can carry on from another computer.</p></details><details><summary>Can I use a phone?</summary><p>To read and try things out, yes. For writing code you'll want a computer with a keyboard.</p></details></div>
+
+  <div class="wl-end"><a class="btn primary big" href="#/lab/l00/m1">Paint your first picture</a><a href="#/course">See the whole course</a><a href="#/help">Help</a></div>
+</div></main></div></div>
 
 </body>
 </html>
